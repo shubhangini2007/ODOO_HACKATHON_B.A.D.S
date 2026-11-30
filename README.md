@@ -31,8 +31,8 @@ The UI was built with the help of AI tools.
 - daksh bansali
 
 ## My Contribution
-[One honest line, e.g. "Worked on the UI design and prompts for the
-dashboard page" or "Helped plan the layout and tested the pages."]
+[ Worked on the UI design and prompts for the
+dashboard page and Helped plan the layout and tested the pages.
 
 ## Future Improvements
 - Add a backend (Node.js / Python) and a database for real inventory data
