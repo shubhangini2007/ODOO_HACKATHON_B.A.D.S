@@ -31,7 +31,7 @@ The UI was built with the help of AI tools.
 - daksh bansali
 
 ## My Contribution
-[ Worked on the UI design and prompts for the
+ Worked on the UI design and prompts for the
 dashboard page and Helped plan the layout and tested the pages.
 
 ## Future Improvements
